@@ -12,5 +12,5 @@ The input command is used to put the program input into a variable.
  - `OA"+"B"="C` print variable `A`, `+`, variable `B`, `=`, and variable `C` to `STDOUT`.
 
 ### Related Pages ###
- - Input
- - Variable
+ - [Input](https://github.com/GamrCorps/Java-Golf-Compiler/wiki/Input)
+ - [Variable](https://github.com/GamrCorps/Java-Golf-Compiler/wiki/Variable)
