@@ -1,6 +1,6 @@
-# Welcome to the Java-Golf-Compiler wiki!
+# Welcome to the Java-Golf-Compiler wiki! #
 
-## Pages
--hgh
--fg
--8
+## Pages ##
+ - hgh
+ - fg
+ - 8
