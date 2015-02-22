@@ -12,5 +12,5 @@ The input command is used to put the program input into a variable.
  - `ISc` - set variable `c` to `STDIN` input, in a `String[]` form.
 
 ### Related Pages ###
- - Output
- - Variable
+ - [Output](https://github.com/GamrCorps/Java-Golf-Compiler/wiki/Output)
+ - [Variable](https://github.com/GamrCorps/Java-Golf-Compiler/wiki/Variable)
